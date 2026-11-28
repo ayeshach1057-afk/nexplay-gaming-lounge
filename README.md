@@ -64,7 +64,6 @@ NEXPLAY/
 ## Group Members
 
 | Name | Roll Number |
-|Section | 1C|
 
 | Fatima Tuz Zahra | 26F-3109 |
 
@@ -73,5 +72,7 @@ NEXPLAY/
 | Ayesha | 26F-3123 |
 
 **Course:** ICT, Section 1C
+
 **University:** National University of Computer & Emerging Sciences (FAST NUCES), Faisalabad-Chiniot Campus
+
 **Submission Date:** 6 December 2026
