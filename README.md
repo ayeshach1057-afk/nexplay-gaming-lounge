@@ -39,7 +39,7 @@ NEXPLAY is a fictional gaming arena that offers cloud gaming, esports tournament
 ## Folder Structure
 
 ```
-NEXPLAY/
+nexplay-gaming-lounge/
 ├── index.html
 ├── about.html
 ├── games.html
@@ -64,11 +64,9 @@ NEXPLAY/
 ## Group Members
 
 | Name | Roll Number |
-
+|---|---|
 | Fatima Tuz Zahra | 26F-3109 |
-
 | Zainab Noor | 26F-3094 |
-
 | Ayesha | 26F-3123 |
 
 **Course:** ICT, Section 1C
