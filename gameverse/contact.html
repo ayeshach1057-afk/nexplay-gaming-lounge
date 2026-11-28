@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About GameVerse and how to contact us.">
+  <title>GameVerse | About &amp; Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR (shared across all pages) ===== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Game<span>Verse</span></a>
+
+      <!-- CSS-only hamburger: checkbox hack (no JavaScript) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="zones.html">Gaming Zones</a></li>
+          <li><a href="games.html">Games Library</a></li>
+          <li><a href="membership.html">Membership &amp; Pricing</a></li>
+          <li><a href="contact.html" class="active">About &amp; Contact</a></li>
+        </ul>
+        <a href="membership.html" class="btn btn-sm">Join Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero ph-contact">
+      <div class="container">
+        <p class="eyebrow">About Us &amp; Command Center</p>
+        <h1>About &amp; <span class="gradient-text">Contact</span></h1>
+        <p>Learn who we are, then tell us how we can help.</p>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section">
+      <div class="container about-layout">
+        <div>
+          <img class="about-img" src="https://images.pexels.com/photos/19228385/pexels-photo-19228385.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Gaming lounge neon setup" loading="lazy">
+          <h2>Built for <span class="gradient-text">champions</span> &amp; night-owl squads</h2>
+          <p>GameVerse is a premium gaming lounge that brings together high-end hardware, friendly competition and a real community under one roof.</p>
+          <p>Whether you are grinding ranked lobbies, relaxing with friends on a console or trying VR for the first time, we have a seat and a setup for you.</p>
+          <div class="highlights">
+            <div class="highlight"><strong>99.9%</strong><span>Uptime</span></div>
+            <div class="highlight"><strong>240 Hz</strong><span>Monitors</span></div>
+            <div class="highlight"><strong>20+</strong><span>Monthly Cups</span></div>
+          </div>
+        </div>
+        <div class="feature-stack">
+          <article class="card">
+            <div class="card-icon">&#127918;</div>
+            <div><h3>Ultimate Gaming Experience</h3><p>High-refresh screens, fast PCs and the latest consoles.</p></div>
+          </article>
+          <article class="card">
+            <div class="card-icon">&#127942;</div>
+            <div><h3>Competitive Tournaments</h3><p>Weekly brackets with prizes for the best squads.</p></div>
+          </article>
+          <article class="card">
+            <div class="card-icon">&#127760;</div>
+            <div><h3>Friendly Community</h3><p>Meet new teammates, form clans and join game nights.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Connect With <span class="gradient-text">GameVerse</span></h2>
+        <p class="section-sub">Ask about memberships, bookings or tournaments. We reply within 24 hours.</p>
+
+        <div class="contact-layout">
+          <aside class="card">
+            <p><span class="status-dot"></span>Support online 24/7</p>
+            <ul class="info-list">
+              <li><span class="card-icon">&#9993;</span> info@gameverse.pk</li>
+              <li><span class="card-icon">&#9742;</span> +92 300 1234567</li>
+              <li><span class="card-icon">&#128205;</span> Main Boulevard, Faisalabad</li>
+              <li><span class="card-icon">&#128339;</span> Open 24 hours, 7 days</li>
+            </ul>
+            <div class="social-row">
+              <a href="#" aria-label="Discord">DC</a>
+              <a href="#" aria-label="Instagram">IG</a>
+              <a href="#" aria-label="YouTube">YT</a>
+              <a href="#" aria-label="Facebook">FB</a>
+            </div>
+          </aside>
+
+          <!-- Validation is done with HTML5 attributes (required, type, minlength) - no JavaScript -->
+          <form class="card" action="mailto:info@gameverse.pk" method="post" enctype="text/plain">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Player Name</label>
+                <input type="text" id="name" name="name" placeholder="Ali Khan" minlength="2" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="ali@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Interested In</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a topic</option>
+                <option>Starter Membership</option>
+                <option>Pro Membership</option>
+                <option>Elite Membership</option>
+                <option>Tournament Registration</option>
+                <option>Booking / General Question</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help..." minlength="10" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-block">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER (shared across all pages) ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">Game<span>Verse</span></a>
+        <p>Your destination for premium gaming, tournaments and community.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="zones.html">Gaming Zones</a></li>
+          <li><a href="games.html">Games Library</a></li>
+          <li><a href="membership.html">Membership &amp; Pricing</a></li>
+          <li><a href="contact.html">About &amp; Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Faisalabad, Pakistan</li>
+          <li>info@gameverse.pk</li>
+          <li>Open 24/7</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 GameVerse. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

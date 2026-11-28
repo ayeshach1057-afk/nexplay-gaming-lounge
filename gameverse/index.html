@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GameVerse Gaming Lounge - PC, console and VR zones, tournaments and memberships.">
+  <title>GameVerse | Gaming Lounge - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR (shared across all pages) ===== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Game<span>Verse</span></a>
+
+      <!-- CSS-only hamburger: checkbox hack (no JavaScript) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="zones.html">Gaming Zones</a></li>
+          <li><a href="games.html">Games Library</a></li>
+          <li><a href="membership.html">Membership &amp; Pricing</a></li>
+          <li><a href="contact.html">About &amp; Contact</a></li>
+        </ul>
+        <a href="membership.html" class="btn btn-sm">Join Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <!-- Layered background (pure CSS) -->
+      <div class="hero-env" aria-hidden="true">
+        <div class="hero-photo"></div>
+        <div class="hero-bg"></div>
+        <div class="hero-grid"></div>
+        <div class="orb orb-purple"></div>
+        <div class="orb orb-blue"></div>
+        <div class="orb orb-pink"></div>
+        <div class="hero-scanlines"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow">Faisalabad's Premium Gaming Lounge</p>
+        <h1>Enter the <span class="gradient-text">GameVerse</span></h1>
+        <p class="hero-sub">Play beyond limits. High-end PCs, next-gen consoles and VR arenas, all under one roof.</p>
+        <div class="hero-actions">
+          <a href="zones.html" class="btn">Explore Zones</a>
+          <a href="membership.html" class="btn btn-outline">View Pricing</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><strong>40+</strong><span>Gaming Stations</span></div>
+        <div class="stat"><strong>150+</strong><span>Games Available</span></div>
+        <div class="stat"><strong>24/7</strong><span>Open Hours</span></div>
+        <div class="stat"><strong>500+</strong><span>Active Members</span></div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED ZONES ===== -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Our <span class="gradient-text">Gaming Zones</span></h2>
+        <p class="section-sub">Pick the setup that matches your playstyle.</p>
+
+        <div class="card-grid grid-3">
+          <article class="card">
+            <div class="card-photo"><img src="https://images.pexels.com/photos/19012034/pexels-photo-19012034.jpeg?auto=compress&cs=tinysrgb&w=800" alt="PC gaming zone" loading="lazy"></div>
+            <h3>PC Zone</h3>
+            <p>RTX-powered rigs, 240Hz monitors and mechanical keyboards for competitive play.</p>
+            <a href="zones.html" class="card-link">Learn more &rarr;</a>
+          </article>
+          <article class="card">
+            <div class="card-photo"><img src="https://images.pexels.com/photos/33050960/pexels-photo-33050960.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Console gaming zone" loading="lazy"></div>
+            <h3>Console Zone</h3>
+            <p>PS5 and Xbox lounges with big screens and comfy couches for you and your squad.</p>
+            <a href="zones.html" class="card-link">Learn more &rarr;</a>
+          </article>
+          <article class="card">
+            <div class="card-photo"><img src="https://images.pexels.com/photos/15327254/pexels-photo-15327254.jpeg?auto=compress&cs=tinysrgb&w=800" alt="VR neon arena" loading="lazy"></div>
+            <h3>VR Arena</h3>
+            <p>Step inside your favourite worlds with full-body immersive virtual reality.</p>
+            <a href="zones.html" class="card-link">Learn more &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== POPULAR GAMES ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Popular <span class="gradient-text">Games</span></h2>
+        <p class="section-sub">Most played titles at the lounge this month.</p>
+
+        <div class="card-grid grid-4">
+          <article class="card game-card">
+            <div class="game-cover cover-1"><img src="https://images.pexels.com/photos/19012046/pexels-photo-19012046.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Valorant esports arena match" loading="lazy"><span>FPS</span></div>
+            <h3>Valorant</h3>
+            <p>Tactical 5v5 shooter</p>
+          </article>
+          <article class="card game-card">
+            <div class="game-cover cover-2"><img src="https://images.pexels.com/photos/28794445/pexels-photo-28794445.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Forza Horizon neon supercar" loading="lazy"><span>RACING</span></div>
+            <h3>Forza Horizon</h3>
+            <p>Open-world racing</p>
+          </article>
+          <article class="card game-card">
+            <div class="game-cover cover-3"><img src="https://images.pexels.com/photos/30651230/pexels-photo-30651230.jpeg?auto=compress&cs=tinysrgb&w=800" alt="EA FC floodlit stadium" loading="lazy"><span>SPORTS</span></div>
+            <h3>EA FC</h3>
+            <p>Football, head to head</p>
+          </article>
+          <article class="card game-card">
+            <div class="game-cover cover-4"><img src="https://images.pexels.com/photos/19012034/pexels-photo-19012034.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Counter-Strike 2 esports setup" loading="lazy"><span>FPS</span></div>
+            <h3>Counter-Strike 2</h3>
+            <p>Competitive esports FPS</p>
+          </article>
+        </div>
+        <div class="center"><a href="games.html" class="btn btn-outline">Browse Full Library</a></div>
+      </div>
+    </section>
+
+    <!-- ===== MEMBERSHIP TEASER ===== -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Membership <span class="gradient-text">Plans</span></h2>
+        <p class="section-sub">More playtime, better rates.</p>
+
+        <div class="card-grid grid-3">
+          <article class="card plan">
+            <h3>Starter</h3>
+            <p class="price">Rs. 1,500<span>/month</span></p>
+            <ul class="plan-list">
+              <li>20 hours of play</li>
+              <li>PC &amp; Console access</li>
+              <li>Free drink on signup</li>
+            </ul>
+          </article>
+          <article class="card plan featured">
+            <span class="badge">Most Popular</span>
+            <h3>Pro</h3>
+            <p class="price">Rs. 3,500<span>/month</span></p>
+            <ul class="plan-list">
+              <li>60 hours of play</li>
+              <li>All zones incl. VR</li>
+              <li>Tournament entry</li>
+            </ul>
+          </article>
+          <article class="card plan">
+            <h3>Elite</h3>
+            <p class="price">Rs. 6,000<span>/month</span></p>
+            <ul class="plan-list">
+              <li>Unlimited play</li>
+              <li>Priority booking</li>
+              <li>Private room discounts</li>
+            </ul>
+          </article>
+        </div>
+        <div class="center"><a href="membership.html" class="btn">See Full Pricing</a></div>
+      </div>
+    </section>
+
+    <!-- ===== CALL TO ACTION ===== -->
+    <section class="cta">
+      <div class="container">
+        <h2>Ready to level up?</h2>
+        <p>Walk in, pick a station and play. First hour is on us for new members.</p>
+        <a href="contact.html" class="btn">Visit Us Today</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (shared across all pages) ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">Game<span>Verse</span></a>
+        <p>Your destination for premium gaming, tournaments and community.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="zones.html">Gaming Zones</a></li>
+          <li><a href="games.html">Games Library</a></li>
+          <li><a href="membership.html">Membership &amp; Pricing</a></li>
+          <li><a href="contact.html">About &amp; Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Faisalabad, Pakistan</li>
+          <li>info@gameverse.pk</li>
+          <li>Open 24/7</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 GameVerse. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
