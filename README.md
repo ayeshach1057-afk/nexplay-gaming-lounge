@@ -65,8 +65,11 @@ NEXPLAY/
 
 | Name | Roll Number |
 |Section | 1C|
+
 | Fatima Tuz Zahra | 26F-3109 |
+
 | Zainab Noor | 26F-3094 |
+
 | Ayesha | 26F-3123 |
 
 **Course:** ICT, Section 1C
