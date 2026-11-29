@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NEXPLAY — Enter The World of Gaming. Play Beyond Limits. Experience Beyond Reality." />
+  <title>NEXPLAY | Enter The World of Gaming</title>
+
+  <!-- Google Fonts: Orbitron (Headings) & Poppins (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="gamezone.css" />
+</head>
+<body>
+        <!-- =========================================================
+         SECTION 3: GAME ZONE (CINEMATIC POSTER SHOWCASE + FILTER)
+         ========================================================= -->
+    <section id="game-zone" class="section zone-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">FEATURED SHOWCASE</span>
+          <h2 class="section-title">EXPLORE <span class="animated-gradient-text">GAME ZONE</span></h2>
+          <p class="section-desc">
+            Six iconic blockbusters rendered in cinematic poster cards. Filter by genre and launch straight into the action.
+          </p>
+        </div>
+
+        <!-- Pure CSS Game Zone Category Filter Radios -->
+        <input type="radio" name="zone-filter" id="zf-all" class="filter-radio" checked />
+        <input type="radio" name="zone-filter" id="zf-fps" class="filter-radio" />
+        <input type="radio" name="zone-filter" id="zf-battle-royale" class="filter-radio" />
+        <input type="radio" name="zone-filter" id="zf-open-world" class="filter-radio" />
+        <input type="radio" name="zone-filter" id="zf-rpg" class="filter-radio" />
+
+        <!-- Game Zone Category Filters -->
+        <div class="filter-bar reveal" id="zoneFilters" role="tablist" aria-label="Filter Game Zone titles">
+          <label for="zf-all" class="filter-btn">All</label>
+          <label for="zf-fps" class="filter-btn">FPS</label>
+          <label for="zf-battle-royale" class="filter-btn">Battle Royale</label>
+          <label for="zf-open-world" class="filter-btn">Open World</label>
+          <label for="zf-rpg" class="filter-btn">Sci-Fi RPG</label>
+        </div>
+
+        <!-- 6 Cinematic Poster Cards -->
+        <div class="zone-grid" id="zoneGrid">
+          <!-- 1. GTA V -->
+          <article class="poster-card reveal" data-category="open-world">
+            <img class="poster-img" src="https://images.pexels.com/photos/35416467/pexels-photo-35416467.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="GTA V neon street supercar" loading="lazy" />
+            <div class="poster-gradient"></div>
+            <span class="poster-badge badge-purple">Open World</span>
+            <div class="poster-content">
+              <h3 class="poster-title">GTA V</h3>
+              <p class="poster-desc">
+                Conquer Los Santos with high-stakes heists, underground street racing, and massive online squad empires.
+              </p>
+              <a href="#modal-gta-v" class="btn btn-cyber btn-sm play-btn">Play Now</a>
+            </div>
+          </article>
+
+          <!-- 2. PUBG -->
+          <article class="poster-card reveal" data-category="battle-royale">
+            <img class="poster-img" src="https://images.pexels.com/photos/19012061/pexels-photo-19012061.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="PUBG competitive battle royale" loading="lazy" />
+            <div class="poster-gradient"></div>
+            <span class="poster-badge badge-blue">Battle Royale</span>
+            <div class="poster-content">
+              <h3 class="poster-title">PUBG</h3>
+              <p class="poster-desc">
+                Parachute into intense 100-player survival zones, gear up tactically, and outlast every rival squad.
+              </p>
+              <a href="#modal-pubg-battlegrounds" class="btn btn-cyber btn-sm play-btn">Play Now</a>
+            </div>
+          </article>
+
+          <!-- 3. Valorant -->
+          <article class="poster-card reveal" data-category="fps">
+            <img class="poster-img" src="https://images.pexels.com/photos/19012046/pexels-photo-19012046.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Valorant esports arena match" loading="lazy" />
+            <div class="poster-gradient"></div>
+            <span class="poster-badge badge-pink">Tactical FPS</span>
+            <div class="poster-content">
+              <h3 class="poster-title">Valorant</h3>
+              <p class="poster-desc">
+                Precision 5v5 gunplay fused with signature agent abilities on the world's sharpest esports stage.
+              </p>
+              <a href="#modal-valorant" class="btn btn-cyber btn-sm play-btn">Play Now</a>
+            </div>
+          </article>
+
+          <!-- 4. Fortnite -->
+          <article class="poster-card reveal" data-category="battle-royale">
+            <img class="poster-img" src="https://images.pexels.com/photos/33050960/pexels-photo-33050960.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Fortnite neon gaming world" loading="lazy" />
+            <div class="poster-gradient"></div>
+            <span class="poster-badge badge-blue">Battle Royale</span>
+            <div class="poster-content">
+              <h3 class="poster-title">Fortnite</h3>
+              <p class="poster-desc">
+                Drop into Zero Build battles, creative islands, and blockbuster seasonal events with your entire squad.
+              </p>
+              <a href="#modal-fortnite" class="btn btn-cyber btn-sm play-btn">Play Now</a>
+            </div>
+          </article>
+
+          <!-- 5. Call of Duty -->
+          <article class="poster-card reveal" data-category="fps">
+            <img class="poster-img" src="https://images.pexels.com/photos/9072214/pexels-photo-9072214.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Call of Duty pro FPS combat" loading="lazy" />
+            <div class="poster-gradient"></div>
+            <span class="poster-badge badge-pink">FPS Action</span>
+            <div class="poster-content">
+              <h3 class="poster-title">Call of Duty</h3>
+              <p class="poster-desc">
+                High-tempo multiplayer combat, deep Gunsmith loadouts, and massive Warzone tactical deployments.
+              </p>
+              <a href="#modal-call-of-duty" class="btn btn-cyber btn-sm play-btn">Play Now</a>
+            </div>
+          </article>
+
+          <!-- 6. Cyberpunk 2077 -->
+          <article class="poster-card reveal" data-category="rpg">
+            <img class="poster-img" src="https://images.pexels.com/photos/15327254/pexels-photo-15327254.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Cyberpunk 2077 futuristic neon city" loading="lazy" />
+            <div class="poster-gradient"></div>
+            <span class="poster-badge badge-purple">Sci-Fi RPG</span>
+            <div class="poster-content">
+              <h3 class="poster-title">Cyberpunk 2077</h3>
+              <p class="poster-desc">
+                Chrome up, breach megacorp firewalls, and carve your legend across the neon skyline of Night City.
+              </p>
+              <a href="#modal-cyberpunk-2077" class="btn btn-cyber btn-sm play-btn">Play Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="cyber-divider" aria-hidden="true"><span></span></div>
+
+
+    <!-- =========================================================
+       GAME DETAILS / CLOUD LAUNCH MODALS (PURE CSS :target)
+       ========================================================= -->
+  <div class="modal-backdrop" id="modal-gta-v" role="dialog" aria-modal="true" aria-labelledby="modal-gta-v-title">
+    <a href="#game-zone" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#game-zone" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/35416467/pexels-photo-35416467.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="GTA V" loading="lazy" />
+        <span class="rating-chip">★ 4.9</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Open World / Action</span>
+          <span class="platform-pill">PC / PS5 / Xbox Series X</span>
+        </div>
+        <h3 class="modal-title" id="modal-gta-v-title">GTA V</h3>
+        <p class="modal-desc">Rule the neon-drenched avenues of Los Santos and Blaine County. Coordinate multi-stage heists, tune exotic supercars, and dominate 30-player online sessions.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Launch Game Now</a>
+          <a href="#game-zone" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-pubg-battlegrounds" role="dialog" aria-modal="true" aria-labelledby="modal-pubg-battlegrounds-title">
+    <a href="#game-zone" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#game-zone" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/19012061/pexels-photo-19012061.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="PUBG: Battlegrounds" loading="lazy" />
+        <span class="rating-chip">★ 4.7</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Battle Royale / Tactical</span>
+          <span class="platform-pill">PC / Console / Mobile</span>
+        </div>
+        <h3 class="modal-title" id="modal-pubg-battlegrounds-title">PUBG: Battlegrounds</h3>
+        <p class="modal-desc">Drop into Erangel, Miramar, and Sanhok with precision ballistics, high-stakes shrinking safe zones, and intense squad tactics.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Launch Game Now</a>
+          <a href="#game-zone" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-valorant" role="dialog" aria-modal="true" aria-labelledby="modal-valorant-title">
+    <a href="#game-zone" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#game-zone" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/19012046/pexels-photo-19012046.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Valorant" loading="lazy" />
+        <span class="rating-chip">★ 4.8</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Tactical FPS</span>
+          <span class="platform-pill">PC / PS5 / Xbox Series X</span>
+        </div>
+        <h3 class="modal-title" id="modal-valorant-title">Valorant</h3>
+        <p class="modal-desc">Execute razor-sharp utility combos, clutch 1v4 spike retakes, and climb competitive Radiant ranks on 128-tick global servers.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Launch Game Now</a>
+          <a href="#game-zone" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-fortnite" role="dialog" aria-modal="true" aria-labelledby="modal-fortnite-title">
+    <a href="#game-zone" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#game-zone" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/33050960/pexels-photo-33050960.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Fortnite" loading="lazy" />
+        <span class="rating-chip">★ 4.8</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Battle Royale / Creative</span>
+          <span class="platform-pill">PC / Console / Cloud</span>
+        </div>
+        <h3 class="modal-title" id="modal-fortnite-title">Fortnite</h3>
+        <p class="modal-desc">Experience fast-paced Battle Royale, Zero Build tournaments, and thousands of community-crafted neon arenas with cross-platform play.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Launch Game Now</a>
+          <a href="#game-zone" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-call-of-duty" role="dialog" aria-modal="true" aria-labelledby="modal-call-of-duty-title">
+    <a href="#game-zone" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#game-zone" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/9072214/pexels-photo-9072214.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Call of Duty" loading="lazy" />
+        <span class="rating-chip">★ 4.8</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">FPS / Action</span>
+          <span class="platform-pill">PC / PS5 / Xbox Series X</span>
+        </div>
+        <h3 class="modal-title" id="modal-call-of-duty-title">Call of Duty</h3>
+        <p class="modal-desc">Customize elite weapon rigs, storm iconic 6v6 arenas, survive Zombies waves, and drop into massive 150-player Warzone showdowns.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Launch Game Now</a>
+          <a href="#game-zone" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-cyberpunk-2077" role="dialog" aria-modal="true" aria-labelledby="modal-cyberpunk-2077-title">
+    <a href="#game-zone" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#game-zone" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/15327254/pexels-photo-15327254.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Cyberpunk 2077" loading="lazy" />
+        <span class="rating-chip">★ 4.9</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Sci-Fi Action RPG</span>
+          <span class="platform-pill">PC / PS5 / Xbox Series X</span>
+        </div>
+        <h3 class="modal-title" id="modal-cyberpunk-2077-title">Cyberpunk 2077</h3>
+        <p class="modal-desc">Step into the future as V, a cyber-enhanced mercenary navigating power, neon intrigue, and high-octane combat in Night City.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Launch Game Now</a>
+          <a href="#game-zone" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-apex-legends" role="dialog" aria-modal="true" aria-labelledby="modal-apex-legends-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/34697345/pexels-photo-34697345.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Apex Legends" loading="lazy" />
+        <span class="rating-chip">★ 4.8</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Action / Hero Shooter</span>
+          <span class="platform-pill">PC / PS5 / Xbox / Switch</span>
+        </div>
+        <h3 class="modal-title" id="modal-apex-legends-title">Apex Legends</h3>
+        <p class="modal-desc">Master legendary characters with tactical ultimates and fluid movement physics in high-stakes squad battle royale arenas.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-counter-strike-2" role="dialog" aria-modal="true" aria-labelledby="modal-counter-strike-2-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/19012034/pexels-photo-19012034.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Counter-Strike 2" loading="lazy" />
+        <span class="rating-chip">★ 4.9</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Action / Competitive FPS</span>
+          <span class="platform-pill">PC (Steam)</span>
+        </div>
+        <h3 class="modal-title" id="modal-counter-strike-2-title">Counter-Strike 2</h3>
+        <p class="modal-desc">Powered by Source 2 with sub-tick accuracy, dynamic smoke grenades, and premier ranked esports matchmaking.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-elden-ring" role="dialog" aria-modal="true" aria-labelledby="modal-elden-ring-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/13930769/pexels-photo-13930769.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Elden Ring" loading="lazy" />
+        <span class="rating-chip">★ 5.0</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Adventure / Action RPG</span>
+          <span class="platform-pill">PC / PS5 / Xbox Series X</span>
+        </div>
+        <h3 class="modal-title" id="modal-elden-ring-title">Elden Ring</h3>
+        <p class="modal-desc">Explore the vast Lands Between, defeat towering demigods, and craft your legend in an award-winning open-world RPG.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-marvel-s-spider-man-2" role="dialog" aria-modal="true" aria-labelledby="modal-marvel-s-spider-man-2-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/37911520/pexels-photo-37911520.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Marvel&#x27;s Spider-Man 2" loading="lazy" />
+        <span class="rating-chip">★ 4.7</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Adventure / Open World</span>
+          <span class="platform-pill">PC / PS5</span>
+        </div>
+        <h3 class="modal-title" id="modal-marvel-s-spider-man-2-title">Marvel&#x27;s Spider-Man 2</h3>
+        <p class="modal-desc">Soar across an expanded New York City using Web Wings, switch seamlessly between two Spider-Men, and face iconic villains.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-forza-horizon-5" role="dialog" aria-modal="true" aria-labelledby="modal-forza-horizon-5-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/28794445/pexels-photo-28794445.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Forza Horizon 5" loading="lazy" />
+        <span class="rating-chip">★ 4.9</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Racing / Open World</span>
+          <span class="platform-pill">PC / Xbox Series X</span>
+        </div>
+        <h3 class="modal-title" id="modal-forza-horizon-5-title">Forza Horizon 5</h3>
+        <p class="modal-desc">Push 700+ supercars to the redline across dynamic weather horizons, desert canyons, and midnight neon drift festivals.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-need-for-speed-unbound" role="dialog" aria-modal="true" aria-labelledby="modal-need-for-speed-unbound-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/28467928/pexels-photo-28467928.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Need for Speed: Unbound" loading="lazy" />
+        <span class="rating-chip">★ 4.6</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Racing / Street Drift</span>
+          <span class="platform-pill">PC / PS5 / Xbox Series X</span>
+        </div>
+        <h3 class="modal-title" id="modal-need-for-speed-unbound-title">Need for Speed: Unbound</h3>
+        <p class="modal-desc">Outrun relentless street pursuits, customize neon bodykits, and dominate underground Lakeshore Grand qualifiers.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-ea-sports-fc-25" role="dialog" aria-modal="true" aria-labelledby="modal-ea-sports-fc-25-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/30651230/pexels-photo-30651230.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="EA Sports FC 25" loading="lazy" />
+        <span class="rating-chip">★ 4.7</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Sports / Football</span>
+          <span class="platform-pill">PC / PS5 / Xbox / Switch</span>
+        </div>
+        <h3 class="modal-title" id="modal-ea-sports-fc-25-title">EA Sports FC 25</h3>
+        <p class="modal-desc">Experience HyperMotionV realism, fast-paced 5v5 Rush matches, and Ultimate Team competition under roaring stadium floodlights.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-rocket-league" role="dialog" aria-modal="true" aria-labelledby="modal-rocket-league-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/14963646/pexels-photo-14963646.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Rocket League" loading="lazy" />
+        <span class="rating-chip">★ 4.8</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Sports / Arcade Arena</span>
+          <span class="platform-pill">PC / PS5 / Xbox / Switch</span>
+        </div>
+        <h3 class="modal-title" id="modal-rocket-league-title">Rocket League</h3>
+        <p class="modal-desc">Rocket-powered battle cars collide with arena soccer. Pull off supersonic aerials and climb ranked 2v2 and 3v3 leagues.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>

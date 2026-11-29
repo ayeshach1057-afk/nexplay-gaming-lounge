@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NEXPLAY — Enter The World of Gaming. Play Beyond Limits. Experience Beyond Reality." />
+  <title>NEXPLAY | Enter The World of Gaming</title>
+
+  <!-- Google Fonts: Orbitron (Headings) & Poppins (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="games.css" />
+</head>
+<body>
+      <!-- =========================================================
+         SECTION 4: GAMES COLLECTION (BENTO ASYMMETRIC GRID)
+         ========================================================= -->
+    <section id="games" class="section collection-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">CURATED CATALOG</span>
+          <h2 class="section-title">GAMES <span class="animated-gradient-text">COLLECTION</span></h2>
+          <p class="section-desc">
+            Discover top-rated titles across Action, Adventure, Racing, and Sports with instant zero-reload category filtering.
+          </p>
+        </div>
+
+        <!-- Pure CSS Games Collection Category Filter Radios -->
+        <input type="radio" name="collection-filter" id="cf-all" class="filter-radio" checked />
+        <input type="radio" name="collection-filter" id="cf-action" class="filter-radio" />
+        <input type="radio" name="collection-filter" id="cf-adventure" class="filter-radio" />
+        <input type="radio" name="collection-filter" id="cf-racing" class="filter-radio" />
+        <input type="radio" name="collection-filter" id="cf-sports" class="filter-radio" />
+
+        <!-- Working Category Filters -->
+        <div class="filter-bar reveal" id="collectionFilters" role="tablist" aria-label="Filter Games Collection">
+          <label for="cf-all" class="filter-btn">All</label>
+          <label for="cf-action" class="filter-btn">Action</label>
+          <label for="cf-adventure" class="filter-btn">Adventure</label>
+          <label for="cf-racing" class="filter-btn">Racing</label>
+          <label for="cf-sports" class="filter-btn">Sports</label>
+        </div>
+
+        <!-- Creative Responsive Bento Grid -->
+        <div class="bento-grid" id="gamesGrid">
+          <!-- Featured Wide Card 1: Action -->
+          <article class="bento-card bento-wide reveal" data-category="action">
+            <div class="bento-media">
+              <img src="https://images.pexels.com/photos/34697345/pexels-photo-34697345.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Apex Legends tactical hero shooter" loading="lazy" />
+              <span class="rating-chip">★ 4.8</span>
+            </div>
+            <div class="bento-info">
+              <div class="bento-meta">
+                <span class="genre-pill">Action</span>
+                <span class="platform-pill">PC · PS5 · Xbox</span>
+              </div>
+              <h3 class="bento-title">Apex Legends</h3>
+              <p class="bento-sub">Fast-paced squad hero shooter across the Frontier.</p>
+              <a href="#modal-apex-legends" class="btn btn-neon-outline btn-sm details-btn">View Details</a>
+            </div>
+          </article>
+
+          <!-- Card 2: Action -->
+          <article class="bento-card reveal" data-category="action">
+            <div class="bento-media">
+              <img src="https://images.pexels.com/photos/19012034/pexels-photo-19012034.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Counter-Strike 2 esports setup" loading="lazy" />
+              <span class="rating-chip">★ 4.9</span>
+            </div>
+            <div class="bento-info">
+              <div class="bento-meta">
+                <span class="genre-pill">Action</span>
+                <span class="platform-pill">PC · Steam</span>
+              </div>
+              <h3 class="bento-title">Counter-Strike 2</h3>
+              <a href="#modal-counter-strike-2" class="btn btn-neon-outline btn-sm details-btn">View Details</a>
+            </div>
+          </article>
+
+          <!-- Card 3: Adventure -->
+          <article class="bento-card reveal" data-category="adventure">
+            <div class="bento-media">
+              <img src="https://images.pexels.com/photos/13930769/pexels-photo-13930769.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Elden Ring dark fantasy adventure" loading="lazy" />
+              <span class="rating-chip">★ 5.0</span>
+            </div>
+            <div class="bento-info">
+              <div class="bento-meta">
+                <span class="genre-pill">Adventure</span>
+                <span class="platform-pill">PC · PS5 · Xbox</span>
+              </div>
+              <h3 class="bento-title">Elden Ring</h3>
+              <a href="#modal-elden-ring" class="btn btn-neon-outline btn-sm details-btn">View Details</a>
+            </div>
+          </article>
+
+          <!-- Card 4: Adventure -->
+          <article class="bento-card reveal" data-category="adventure">
+            <div class="bento-media">
+              <img src="https://images.pexels.com/photos/37911520/pexels-photo-37911520.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Spider-Man 2 neon skyline adventure" loading="lazy" />
+              <span class="rating-chip">★ 4.7</span>
+            </div>
+            <div class="bento-info">
+              <div class="bento-meta">
+                <span class="genre-pill">Adventure</span>
+                <span class="platform-pill">PC · PS5</span>
+              </div>
+              <h3 class="bento-title">Spider-Man 2</h3>
+              <a href="#modal-marvel-s-spider-man-2" class="btn btn-neon-outline btn-sm details-btn">View Details</a>
+            </div>
+          </article>
+
+          <!-- Featured Wide Card 5: Racing -->
+          <article class="bento-card bento-wide reveal" data-category="racing">
+            <div class="bento-media">
+              <img src="https://images.pexels.com/photos/28794445/pexels-photo-28794445.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Forza Horizon 5 blue neon supercar" loading="lazy" />
+              <span class="rating-chip">★ 4.9</span>
+            </div>
+            <div class="bento-info">
+              <div class="bento-meta">
+                <span class="genre-pill">Racing</span>
+                <span class="platform-pill">PC · Xbox Series X</span>
+              </div>
+              <h3 class="bento-title">Forza Horizon 5</h3>
+              <p class="bento-sub">700+ supercars across neon midnight drift circuits.</p>
+              <a href="#modal-forza-horizon-5" class="btn btn-neon-outline btn-sm details-btn">View Details</a>
+            </div>
+          </article>
+
+          <!-- Card 6: Racing -->
+          <article class="bento-card reveal" data-category="racing">
+            <div class="bento-media">
+              <img src="https://images.pexels.com/photos/28467928/pexels-photo-28467928.jpeg?auto=compress&cs=tinysrgb&w=900" alt="NFS Unbound neon street racer" loading="lazy" />
+              <span class="rating-chip">★ 4.6</span>
+            </div>
+            <div class="bento-info">
+              <div class="bento-meta">
+                <span class="genre-pill">Racing</span>
+                <span class="platform-pill">PC · PS5 · Xbox</span>
+              </div>
+              <h3 class="bento-title">NFS: Unbound</h3>
+              <a href="#modal-need-for-speed-unbound" class="btn btn-neon-outline btn-sm details-btn">View Details</a>
+            </div>
+          </article>
+
+          <!-- Card 7: Sports -->
+          <article class="bento-card reveal" data-category="sports">
+            <div class="bento-media">
+              <img src="https://images.pexels.com/photos/30651230/pexels-photo-30651230.jpeg?auto=compress&cs=tinysrgb&w=900" alt="EA Sports FC 25 floodlit stadium" loading="lazy" />
+              <span class="rating-chip">★ 4.7</span>
+            </div>
+            <div class="bento-info">
+              <div class="bento-meta">
+                <span class="genre-pill">Sports</span>
+                <span class="platform-pill">PC · PS5 · Xbox</span>
+              </div>
+              <h3 class="bento-title">EA Sports FC 25</h3>
+              <a href="#modal-ea-sports-fc-25" class="btn btn-neon-outline btn-sm details-btn">View Details</a>
+            </div>
+          </article>
+
+          <!-- Card 8: Sports -->
+          <article class="bento-card reveal" data-category="sports">
+            <div class="bento-media">
+              <img src="https://images.pexels.com/photos/14963646/pexels-photo-14963646.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Rocket League arena stadium" loading="lazy" />
+              <span class="rating-chip">★ 4.8</span>
+            </div>
+            <div class="bento-info">
+              <div class="bento-meta">
+                <span class="genre-pill">Sports</span>
+                <span class="platform-pill">PC · Console</span>
+              </div>
+              <h3 class="bento-title">Rocket League</h3>
+              <a href="#modal-rocket-league" class="btn btn-neon-outline btn-sm details-btn">View Details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="cyber-divider" aria-hidden="true"><span></span></div>
+
+    <div class="modal-backdrop" id="modal-apex-legends" role="dialog" aria-modal="true" aria-labelledby="modal-apex-legends-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/34697345/pexels-photo-34697345.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Apex Legends" loading="lazy" />
+        <span class="rating-chip">★ 4.8</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Action / Hero Shooter</span>
+          <span class="platform-pill">PC / PS5 / Xbox / Switch</span>
+        </div>
+        <h3 class="modal-title" id="modal-apex-legends-title">Apex Legends</h3>
+        <p class="modal-desc">Master legendary characters with tactical ultimates and fluid movement physics in high-stakes squad battle royale arenas.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-counter-strike-2" role="dialog" aria-modal="true" aria-labelledby="modal-counter-strike-2-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/19012034/pexels-photo-19012034.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Counter-Strike 2" loading="lazy" />
+        <span class="rating-chip">★ 4.9</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Action / Competitive FPS</span>
+          <span class="platform-pill">PC (Steam)</span>
+        </div>
+        <h3 class="modal-title" id="modal-counter-strike-2-title">Counter-Strike 2</h3>
+        <p class="modal-desc">Powered by Source 2 with sub-tick accuracy, dynamic smoke grenades, and premier ranked esports matchmaking.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-elden-ring" role="dialog" aria-modal="true" aria-labelledby="modal-elden-ring-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/13930769/pexels-photo-13930769.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Elden Ring" loading="lazy" />
+        <span class="rating-chip">★ 5.0</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Adventure / Action RPG</span>
+          <span class="platform-pill">PC / PS5 / Xbox Series X</span>
+        </div>
+        <h3 class="modal-title" id="modal-elden-ring-title">Elden Ring</h3>
+        <p class="modal-desc">Explore the vast Lands Between, defeat towering demigods, and craft your legend in an award-winning open-world RPG.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-marvel-s-spider-man-2" role="dialog" aria-modal="true" aria-labelledby="modal-marvel-s-spider-man-2-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/37911520/pexels-photo-37911520.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Marvel&#x27;s Spider-Man 2" loading="lazy" />
+        <span class="rating-chip">★ 4.7</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Adventure / Open World</span>
+          <span class="platform-pill">PC / PS5</span>
+        </div>
+        <h3 class="modal-title" id="modal-marvel-s-spider-man-2-title">Marvel&#x27;s Spider-Man 2</h3>
+        <p class="modal-desc">Soar across an expanded New York City using Web Wings, switch seamlessly between two Spider-Men, and face iconic villains.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-forza-horizon-5" role="dialog" aria-modal="true" aria-labelledby="modal-forza-horizon-5-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/28794445/pexels-photo-28794445.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Forza Horizon 5" loading="lazy" />
+        <span class="rating-chip">★ 4.9</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Racing / Open World</span>
+          <span class="platform-pill">PC / Xbox Series X</span>
+        </div>
+        <h3 class="modal-title" id="modal-forza-horizon-5-title">Forza Horizon 5</h3>
+        <p class="modal-desc">Push 700+ supercars to the redline across dynamic weather horizons, desert canyons, and midnight neon drift festivals.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-need-for-speed-unbound" role="dialog" aria-modal="true" aria-labelledby="modal-need-for-speed-unbound-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/28467928/pexels-photo-28467928.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Need for Speed: Unbound" loading="lazy" />
+        <span class="rating-chip">★ 4.6</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Racing / Street Drift</span>
+          <span class="platform-pill">PC / PS5 / Xbox Series X</span>
+        </div>
+        <h3 class="modal-title" id="modal-need-for-speed-unbound-title">Need for Speed: Unbound</h3>
+        <p class="modal-desc">Outrun relentless street pursuits, customize neon bodykits, and dominate underground Lakeshore Grand qualifiers.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-ea-sports-fc-25" role="dialog" aria-modal="true" aria-labelledby="modal-ea-sports-fc-25-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/30651230/pexels-photo-30651230.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="EA Sports FC 25" loading="lazy" />
+        <span class="rating-chip">★ 4.7</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Sports / Football</span>
+          <span class="platform-pill">PC / PS5 / Xbox / Switch</span>
+        </div>
+        <h3 class="modal-title" id="modal-ea-sports-fc-25-title">EA Sports FC 25</h3>
+        <p class="modal-desc">Experience HyperMotionV realism, fast-paced 5v5 Rush matches, and Ultimate Team competition under roaring stadium floodlights.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-rocket-league" role="dialog" aria-modal="true" aria-labelledby="modal-rocket-league-title">
+    <a href="#games" class="modal-overlay-close" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#games" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-media">
+        <img src="https://images.pexels.com/photos/14963646/pexels-photo-14963646.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Rocket League" loading="lazy" />
+        <span class="rating-chip">★ 4.8</span>
+      </div>
+      <div class="modal-body">
+        <div class="bento-meta">
+          <span class="genre-pill">Sports / Arcade Arena</span>
+          <span class="platform-pill">PC / PS5 / Xbox / Switch</span>
+        </div>
+        <h3 class="modal-title" id="modal-rocket-league-title">Rocket League</h3>
+        <p class="modal-desc">Rocket-powered battle cars collide with arena soccer. Pull off supersonic aerials and climb ranked 2v2 and 3v3 leagues.</p>
+        <div class="modal-actions">
+          <a href="#pricing" class="btn btn-cyber btn-sm">Play In Cloud Arena</a>
+          <a href="#games" class="btn btn-neon-outline btn-sm">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
