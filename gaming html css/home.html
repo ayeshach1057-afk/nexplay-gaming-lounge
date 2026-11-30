@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NEXPLAY — Enter The World of Gaming. Play Beyond Limits. Experience Beyond Reality." />
+  <title>NEXPLAY | Enter The World of Gaming</title>
+
+  <!-- Google Fonts: Orbitron (Headings) & Poppins (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+
+     <!-- =========================================================
+       STICKY FUTURISTIC NAVIGATION BAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Brand Logo -->
+      <a href="#home" class="logo" aria-label="NEXPLAY Home">
+        <span class="logo-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="20,2 37,11 37,29 20,38 3,29 3,11" stroke="url(#nxGrad)" stroke-width="2.2" fill="rgba(139,92,246,0.14)" />
+            <polygon points="20,7 32,13.5 32,26.5 20,33 8,26.5 8,13.5" stroke="rgba(0,212,255,0.45)" stroke-width="1" fill="none" />
+            <path d="M13 26V14L27 26V14" stroke="url(#nxGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <defs>
+              <linearGradient id="nxGrad" x1="3" y1="2" x2="37" y2="38" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8B5CF6" />
+                <stop offset="0.5" stop-color="#00D4FF" />
+                <stop offset="1" stop-color="#EC4899" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-wordmark">
+          NEX<span class="animated-gradient-text">PLAY</span>
+        </span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle -->
+      <input type="checkbox" id="navToggle" class="nav-toggle-checkbox" aria-hidden="true" />
+
+      <!-- Navigation Menu -->
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#game-zone" class="nav-link">Game Zone</a></li>
+          <li><a href="#games" class="nav-link">Games</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#pricing" class="btn btn-cyber btn-sm nav-cta">Join Arena</a>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle (Pure CSS) -->
+      <label for="navToggle" class="hamburger" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: CINEMATIC AAA HERO SECTION
+         ========================================================= -->
+    <section id="home" class="hero">
+      <!-- Multi-Layer Cinematic Environment -->
+      <div class="hero-env" aria-hidden="true">
+        <!-- Layer 1: Zooming Cyberpunk / Futuristic Gaming World -->
+        <div class="hero-bg-image"></div>
+        <!-- Layer 2: Animated Multi-Tone Gradient Vignette -->
+        <div class="hero-gradient-overlay"></div>
+        <!-- Layer 3: Animated 3D Perspective Cyber Grid Floor -->
+        <div class="hero-cyber-grid"></div>
+        <!-- Layer 4: Atmospheric Fog & Sweeping Light Beams -->
+        <div class="hero-fog fog-1"></div>
+        <div class="hero-fog fog-2"></div>
+        <div class="hero-beam beam-1"></div>
+        <div class="hero-beam beam-2"></div>
+        <!-- Layer 5: Ambient Neon Energy Orbs (Parallax) -->
+        <div class="energy-orb orb-purple"></div>
+        <div class="energy-orb orb-blue"></div>
+        <div class="energy-orb orb-pink"></div>
+        <!-- Layer 6: Pure CSS Floating Neon Particles -->
+        <div class="hero-particles" aria-hidden="true">
+          <span class="particle p-purple" style="left:6%;top:88%;width:3px;height:3px;animation-duration:14s;animation-delay:0s;"></span>
+          <span class="particle p-blue" style="left:14%;top:72%;width:4px;height:4px;animation-duration:18s;animation-delay:-4s;"></span>
+          <span class="particle p-pink" style="left:22%;top:95%;width:3px;height:3px;animation-duration:16s;animation-delay:-8s;"></span>
+          <span class="particle p-blue" style="left:31%;top:64%;width:5px;height:5px;animation-duration:20s;animation-delay:-2s;"></span>
+          <span class="particle p-purple" style="left:39%;top:84%;width:3px;height:3px;animation-duration:15s;animation-delay:-6s;"></span>
+          <span class="particle p-pink" style="left:48%;top:92%;width:4px;height:4px;animation-duration:19s;animation-delay:-10s;"></span>
+          <span class="particle p-blue" style="left:57%;top:70%;width:3px;height:3px;animation-duration:17s;animation-delay:-3s;"></span>
+          <span class="particle p-purple" style="left:66%;top:89%;width:5px;height:5px;animation-duration:21s;animation-delay:-7s;"></span>
+          <span class="particle p-pink" style="left:75%;top:76%;width:3px;height:3px;animation-duration:14s;animation-delay:-1s;"></span>
+          <span class="particle p-blue" style="left:84%;top:94%;width:4px;height:4px;animation-duration:18s;animation-delay:-9s;"></span>
+          <span class="particle p-purple" style="left:92%;top:68%;width:3px;height:3px;animation-duration:16s;animation-delay:-5s;"></span>
+          <span class="particle p-pink" style="left:10%;top:46%;width:4px;height:4px;animation-duration:20s;animation-delay:-11s;"></span>
+          <span class="particle p-blue" style="left:19%;top:34%;width:3px;height:3px;animation-duration:15s;animation-delay:-3s;"></span>
+          <span class="particle p-purple" style="left:28%;top:52%;width:4px;height:4px;animation-duration:19s;animation-delay:-8s;"></span>
+          <span class="particle p-pink" style="left:37%;top:28%;width:3px;height:3px;animation-duration:17s;animation-delay:-12s;"></span>
+          <span class="particle p-blue" style="left:46%;top:44%;width:5px;height:5px;animation-duration:22s;animation-delay:-4s;"></span>
+          <span class="particle p-purple" style="left:55%;top:32%;width:3px;height:3px;animation-duration:16s;animation-delay:-9s;"></span>
+          <span class="particle p-pink" style="left:64%;top:50%;width:4px;height:4px;animation-duration:18s;animation-delay:-2s;"></span>
+          <span class="particle p-blue" style="left:73%;top:38%;width:3px;height:3px;animation-duration:15s;animation-delay:-7s;"></span>
+          <span class="particle p-purple" style="left:82%;top:54%;width:5px;height:5px;animation-duration:21s;animation-delay:-13s;"></span>
+          <span class="particle p-pink" style="left:90%;top:30%;width:3px;height:3px;animation-duration:17s;animation-delay:-6s;"></span>
+          <span class="particle p-blue" style="left:15%;top:18%;width:3px;height:3px;animation-duration:19s;animation-delay:-14s;"></span>
+          <span class="particle p-purple" style="left:35%;top:14%;width:4px;height:4px;animation-duration:16s;animation-delay:-5s;"></span>
+          <span class="particle p-pink" style="left:52%;top:16%;width:3px;height:3px;animation-duration:20s;animation-delay:-10s;"></span>
+          <span class="particle p-blue" style="left:70%;top:20%;width:4px;height:4px;animation-duration:18s;animation-delay:-8s;"></span>
+          <span class="particle p-purple" style="left:87%;top:15%;width:3px;height:3px;animation-duration:15s;animation-delay:-2s;"></span>
+        </div>
+        <!-- Layer 7: Subtle CRT / Tactical Scanlines -->
+        <div class="hero-scanlines"></div>
+      </div>
+
+      <!-- Floating Futuristic HUD Interface Elements -->
+      <div class="hero-hud hud-left" aria-hidden="true">
+        <div class="hud-chip">
+          <span class="hud-dot"></span>
+          <span>ARENA SERVER // ONLINE</span>
+        </div>
+        <div class="hud-metrics">
+          <div><span class="hud-k">PING</span><span class="hud-v">12 MS</span></div>
+          <div><span class="hud-k">TICK</span><span class="hud-v">128 HZ</span></div>
+          <div><span class="hud-k">REGION</span><span class="hud-v">GLOBAL</span></div>
+        </div>
+      </div>
+
+      <div class="hero-hud hud-right" aria-hidden="true">
+        <div class="hud-ring">
+          <span class="hud-ring-core">NX-09</span>
+        </div>
+        <div class="hud-coords">
+          <span>LAT 37.7749° N</span>
+          <span>SEC // CYBER-CORE</span>
+        </div>
+      </div>
+
+      <!-- Hero Main Content -->
+      <div class="container hero-content">
+        <div class="hero-eyebrow reveal">
+          <span class="eyebrow-pulse"></span>
+          <span>NEXT-GEN ESPORTS &amp; IMMERSIVE CLOUD ARENA</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          ENTER THE <span class="animated-gradient-text">WORLD</span><br />
+          OF <span class="animated-gradient-text">GAMING</span>
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          Play Beyond Limits. Experience Beyond Reality.
+        </p>
+
+        <p class="hero-description reveal">
+          Step into an ultra-low-latency gaming universe engineered for competitive squads, next-gen AAA adventures, and nonstop global tournaments.
+        </p>
+
+        <!-- Two Premium Animated CTA Buttons -->
+        <div class="hero-actions reveal">
+          <a href="#game-zone" class="btn btn-cyber btn-lg">
+            <span>EXPLORE GAMES</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#pricing" class="btn btn-neon-outline btn-lg">
+            <span>JOIN THE COMMUNITY</span>
+          </a>
+        </div>
+
+        <!-- Animated Hero Statistics -->
+        <div class="hero-stats reveal" id="heroStats">
+          <div class="stat-pod">
+            <div class="stat-number">
+              <span class="counter">50+</span>
+            </div>
+            <div class="stat-label">Games</div>
+          </div>
+
+          <div class="stat-pod">
+            <div class="stat-number">
+              <span class="counter">10K+</span>
+            </div>
+            <div class="stat-label">Players</div>
+          </div>
+
+          <div class="stat-pod">
+            <div class="stat-number">
+              <span class="counter">24/7</span>
+            </div>
+            <div class="stat-label">Gaming</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Futuristic Scroll-Down Indicator -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue-label">SCROLL</span>
+        <span class="scroll-cue-track">
+          <span class="scroll-cue-dot"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- Creative Neon Section Divider -->
+    <div class="cyber-divider" aria-hidden="true"><span></span></div>
+  </main>
+</body>
